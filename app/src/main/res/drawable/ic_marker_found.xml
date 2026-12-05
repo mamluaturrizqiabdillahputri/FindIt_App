@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="48dp"
+    android:viewportWidth="36"
+    android:viewportHeight="48">
+    <!-- Pin Body (Green) -->
+    <path
+        android:fillColor="#10B981"
+        android:strokeColor="#047857"
+        android:strokeWidth="1.5"
+        android:pathData="M18,2 C9.16,2 2,9.16 2,18 C2,28.5 18,46 18,46 C18,46 34,28.5 34,18 C34,9.16 26.84,2 18,2 Z" />
+    <!-- White Inner Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,18 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- Center Green Checkmark/Found Symbol -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M15,20.5 l-3,-3 l-2,2 l5,5 l9,-9 l-2,-2 z" />
+</vector>

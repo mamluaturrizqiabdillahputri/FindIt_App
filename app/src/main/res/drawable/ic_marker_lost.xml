@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="48dp"
+    android:viewportWidth="36"
+    android:viewportHeight="48">
+    <!-- Pin Body (Red) -->
+    <path
+        android:fillColor="#EF4444"
+        android:strokeColor="#B91C1C"
+        android:strokeWidth="1.5"
+        android:pathData="M18,2 C9.16,2 2,9.16 2,18 C2,28.5 18,46 18,46 C18,46 34,28.5 34,18 C34,9.16 26.84,2 18,2 Z" />
+    <!-- White Inner Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,18 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- Center Red Exclamation/Lost Symbol -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M16.5,11 h3 v7 h-3 z M16.5,20.5 h3 v3 h-3 z" />
+</vector>

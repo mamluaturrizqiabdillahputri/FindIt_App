@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soft Pastel Blue Theme Palette -->
+    <color name="navy_primary">#1E3A8A</color>
+    <color name="pastel_navy_dark">#1E293B</color>
+    <color name="blue_secondary">#2563EB</color>
+    <color name="pastel_blue_primary">#3B82F6</color>
+    <color name="pastel_blue_secondary">#60A5FA</color>
+    <color name="pastel_blue_light">#93C5FD</color>
+    <color name="pastel_blue_tint">#BFDBFE</color>
+    <color name="light_blue_accent">#60A5FA</color>
+    <color name="light_blue_bg">#EFF6FF</color>
+    <color name="dark_blue_text">#0F172A</color>
+
+    <!-- Glassmorphism Card & Stroke Colors -->
+    <color name="glass_card_bg">#FAFCFF</color>
+    <color name="glass_stroke">#CBD5E1</color>
+    <color name="glass_stroke_light">#E2E8F0</color>
+    <color name="glass_highlight">#FFFFFF</color>
+
+    <!-- Soft Pastel Report Badges & Accents -->
+    <color name="badge_lost">#EF4444</color>
+    <color name="badge_lost_soft_bg">#FEF2F2</color>
+    <color name="badge_lost_stroke">#FCA5A5</color>
+    <color name="badge_lost_bg">#FEF2F2</color>
+
+    <color name="badge_found">#10B981</color>
+    <color name="badge_found_soft_bg">#ECFDF5</color>
+    <color name="badge_found_stroke">#6EE7B7</color>
+    <color name="badge_found_bg">#ECFDF5</color>
+
+    <!-- Status Colors -->
+    <color name="status_reported">#F59E0B</color>
+    <color name="status_in_progress">#3B82F6</color>
+    <color name="status_found">#10B981</color>
+    <color name="status_completed">#64748B</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_text">#64748B</color>
+    <color name="light_gray">#E2E8F0</color>
+</resources>

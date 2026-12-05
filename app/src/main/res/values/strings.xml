@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">FindIt</string>
+    <string name="app_subtitle">Campus Lost &amp; Found - Sekolah Vokasi UGM</string>
+    <string name="greeting_hello">Halo, Selamat Datang!</string>
+    <string name="greeting_user">Halo, %1$s!</string>
+
+    <!-- Activity Titles -->
+    <string name="title_main">Beranda FindIt</string>
+    <string name="title_login">Masuk Akun FindIt</string>
+    <string name="title_report">Formulir Pelaporan</string>
+    <string name="title_map">Peta Persebaran Laporan</string>
+    <string name="title_detail">Detail Laporan</string>
+    <string name="title_profile">Profil &amp; Riwayat Laporan</string>
+
+    <!-- Login Strings -->
+    <string name="subtitle_login">Silakan isi identitas Anda untuk membuat &amp; mengelola laporan</string>
+    <string name="label_login_name">Nama Lengkap</string>
+    <string name="hint_login_name">Contoh: Budi Santoso</string>
+    <string name="label_login_email">Email UGM / Instansi</string>
+    <string name="hint_login_email">budi.santoso@mail.ugm.ac.id</string>
+    <string name="label_login_role">Peran / Status Pengguna</string>
+    <string name="btn_login">Masuk ke Aplikasi</string>
+    <string name="btn_logout">Keluar Akun</string>
+
+    <!-- Section Labels -->
+    <string name="label_main_nav">Akses Cepat</string>
+    <string name="label_categories">Kategori Barang</string>
+    <string name="label_recent_reports">Laporan Terbaru</string>
+    <string name="search_hint">Cari nama, kategori, atau lokasi barang&#8230;</string>
+
+    <!-- Report Types -->
+    <string name="report_type_lost">Barang Hilang</string>
+    <string name="report_type_found">Barang Temuan</string>
+
+    <!-- Status -->
+    <string name="status_reported">Dilaporkan</string>
+    <string name="status_in_progress">Dalam proses pencarian</string>
+    <string name="status_found">Ditemukan / Dititipkan</string>
+    <string name="status_completed">Selesai</string>
+
+    <!-- Form Labels -->
+    <string name="label_report_type">Jenis Laporan</string>
+    <string name="label_item_name">Nama Barang</string>
+    <string name="hint_item_name">Contoh: Dompet Kulit Cokelat, Kunci Motor, KTM UGM</string>
+    <string name="label_category">Kategori Barang</string>
+    <string name="label_description">Deskripsi &amp; Ciri-Ciri Barang</string>
+    <string name="hint_description">Jelaskan ciri-ciri khusus barang, merk, warna, nomor identitas, dll.</string>
+    <string name="label_photo">Foto Barang</string>
+    <string name="btn_select_photo">Pilih / Ambil Foto</string>
+    <string name="label_date_time">Tanggal &amp; Waktu Kejadian</string>
+    <string name="hint_date_time">Pilih Tanggal &amp; Waktu</string>
+    <string name="label_location">Lokasi Kejadian / Penemuan</string>
+    <string name="hint_location">Contoh: Gedung Teaching Industry Learning Center (TILC) SV UGM</string>
+    <string name="btn_pick_location">Pilih Lokasi pada Peta</string>
+    <string name="btn_gps_location">Gunakan GPS Perangkat</string>
+    <string name="btn_submit_report">Kirim Laporan</string>
+
+    <!-- Detail Labels -->
+    <string name="label_storage_location">Lokasi Penitipan / Penyimpanan</string>
+    <string name="sample_storage_location">Pos Keamanan SV UGM (Gedung TILC)</string>
+    <string name="label_reporter_info">Informasi Pelapor</string>
+    <string name="sample_reporter_name">Mahasiswa SV UGM</string>
+    <string name="btn_open_in_map">Lihat di Peta Digital</string>
+    <string name="btn_delete_report">Hapus Laporan Ini</string>
+    <string name="sample_detail_category">Kategori: Elektronik &amp; Gadget</string>
+    <string name="sample_detail_date_time">Waktu Kejadian: 14 Mei 2025, 10:30 WIB</string>
+    <string name="sample_detail_desc">Ditemukan kunci motor merek Honda dengan gantungan kunci berlogo UGM di sekitar lorong lantai 2 Gedung TILC SV UGM.</string>
+    <string name="sample_detail_location">Lokasi Kejadian: Gedung TILC Sekolah Vokasi UGM</string>
+
+    <!-- Map Overlay -->
+    <string name="filter_all">Semua</string>
+    <string name="map_legend_lost">Barang Hilang (Merah)</string>
+    <string name="map_legend_found">Barang Temuan (Hijau)</string>
+
+    <!-- Profile Labels -->
+    <string name="user_name">Budi Santoso</string>
+    <string name="user_role">Mahasiswa SV UGM - D4 SIG</string>
+    <string name="user_email">budi.santoso@mail.ugm.ac.id</string>
+    <string name="desc_profile_photo">Foto Profil</string>
+    <string name="stat_my_reports">Total Laporan</string>
+    <string name="stat_lost">Barang Hilang</string>
+    <string name="stat_found">Barang Temuan</string>
+    <string name="sample_stat_total">3</string>
+    <string name="sample_stat_lost">2</string>
+    <string name="sample_stat_found">1</string>
+    <string name="label_my_history">Riwayat Laporan Saya</string>
+
+    <!-- Card Sample Placeholders -->
+    <string name="desc_photo">Foto Barang</string>
+    <string name="sample_badge_lost">BARANG HILANG</string>
+    <string name="sample_category">Elektronik</string>
+    <string name="sample_item_name">Kunci Motor Honda</string>
+    <string name="sample_location">Lokasi: Perpustakaan SV UGM</string>
+
+    <!-- Placeholders -->
+    <string name="placeholder_map">Tampilan Peta Digital OpenFreeMap / MapLibre Native Android (SV UGM, Yogyakarta)</string>
+
+    <!-- Buttons & Navigation -->
+    <string name="btn_report_lost">Lapor Barang Hilang</string>
+    <string name="btn_report_found">Lapor Barang Temuan</string>
+    <string name="btn_open_map">Peta Persebaran</string>
+    <string name="btn_open_detail">Lihat Detail</string>
+    <string name="btn_open_profile">Profil &amp; Riwayat</string>
+    <string name="btn_back">Kembali</string>
+</resources>

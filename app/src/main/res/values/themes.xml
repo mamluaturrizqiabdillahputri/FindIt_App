@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme with Times New Roman (Serif) typography -->
+    <style name="Base.Theme.FindIt" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/navy_primary</item>
+        <item name="colorSecondary">@color/blue_secondary</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <style name="Theme.FindIt" parent="Base.Theme.FindIt" />
+</resources>
